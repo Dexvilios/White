@@ -1,1 +1,1 @@
-
+https://raw.githubusercontent.com/FlyingDashie/Free-node-autotest/refs/heads/main/clash.yaml

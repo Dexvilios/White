@@ -2,3 +2,4 @@ https://raw.githubusercontent.com/FlyingDashie/Free-node-autotest/refs/heads/mai
 https://raw.githubusercontent.com/Chaos2020/wanda/refs/heads/main/daili.yaml
 https://raw.githubusercontent.com/Chaos2020/wanda/refs/heads/main/daili2.yaml
 https://raw.githubusercontent.com/wentao883/TG-wxgqlfx_LSDY/refs/heads/main/pdyjdy_LSDY
+https://raw.githubusercontent.com/SinaM0099/Khone/refs/heads/main/txt2
